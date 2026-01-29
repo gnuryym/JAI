@@ -1,0 +1,111 @@
+Учитывая все свои советы измени промпт
+
+Project Name: AmanAI — ethically oriented AI platform for early health assessment
+
+Task Description for Builder:
+Create a website interface where users can interact with AI for preliminary health evaluation. The site should include:
+
+Main AI Chat:
+
+Focused on medical specialization but not a substitute for a doctor.
+
+Users can send text descriptions of symptoms and upload photos of wounds, cuts, or inflammation.
+
+AI provides:
+
+Possible health issues with risk levels (low, medium, high).
+
+Recommended actions (monitoring, consulting a doctor, urgent visit).
+
+If information is insufficient, AI asks follow-up questions to gather missing details.
+
+Quick Question Buttons:
+
+For faster assessment.
+
+Examples: “Pain: severe/mild,” “Is there bleeding?” “Fever above 38°C?”
+
+Emergency Situations:
+
+If risk is high or condition is critical, AI immediately displays:
+
+Emergency contacts based on user location.
+
+Recommendation to contact a doctor or call emergency services.
+
+Design & Interface:
+
+Simple, clean chat panel.
+
+Quick symptom selection buttons.
+
+Photo upload feature.
+
+Risk notifications with clear alerts.
+
+Technical Requirements:
+
+Responsive design for desktop and mobile.
+
+User data protected; photos are not stored without consent.
+
+AI works via API and returns structured responses with risk categorization.
+
+Prototype Goal:
+Demonstrate how users interact with the AI for early health evaluation and visualize the interface before full development.
+
+Учитывая все свои советы измени промпт
+
+Project Name: AmanAI — ethically oriented AI platform for early health assessment
+
+Task Description for Builder:
+Create a website interface where users can interact with AI for preliminary health evaluation. The site should include:
+
+Main AI Chat:
+
+Focused on medical specialization but not a substitute for a doctor.
+
+Users can send text descriptions of symptoms and upload photos of wounds, cuts, or inflammation.
+
+AI provides:
+
+Possible health issues with risk levels (low, medium, high).
+
+Recommended actions (monitoring, consulting a doctor, urgent visit).
+
+If information is insufficient, AI asks follow-up questions to gather missing details.
+
+Quick Question Buttons:
+
+For faster assessment.
+
+Examples: “Pain: severe/mild,” “Is there bleeding?” “Fever above 38°C?”
+
+Emergency Situations:
+
+If risk is high or condition is critical, AI immediately displays:
+
+Emergency contacts based on user location.
+
+Recommendation to contact a doctor or call emergency services.
+
+Design & Interface:
+
+Simple, clean chat panel.
+
+Quick symptom selection buttons.
+
+Photo upload feature.
+
+Risk notifications with clear alerts.
+
+Technical Requirements:
+
+Responsive design for desktop and mobile.
+
+User data protected; photos are not stored without consent.
+
+AI works via API and returns structured responses with risk categorization.
+
+Prototype Goal:
+Demonstrate how users interact with the AI for early health evaluation and visualize the interface before full development.
