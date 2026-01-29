@@ -11,6 +11,15 @@ export default {
         sm: ".1875rem", /* 3px */
       },
       colors: {
+        // Custom Medical Theme Colors
+        ivory: {
+          DEFAULT: "#FFFFF0",
+          dark: "#DED09F",
+        },
+        medical: {
+          green: "#008000",
+          dark: "#006400",
+        },
         // Flat / base colors (regular buttons)
         background: "hsl(var(--background) / <alpha-value>)",
         foreground: "hsl(var(--foreground) / <alpha-value>)",
