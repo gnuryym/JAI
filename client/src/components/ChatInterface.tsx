@@ -27,7 +27,7 @@ export function ChatInterface() {
     {
       id: "welcome",
       role: "assistant",
-      content: "Hello. I'm AmanAI, your early health assessment assistant. Please describe your symptoms or upload a photo of the affected area."
+      content: "Hello. I'm JAI, your early health assessment assistant. Please describe your symptoms or upload a photo of the affected area."
     }
   ]);
   const [inputValue, setInputValue] = useState("");

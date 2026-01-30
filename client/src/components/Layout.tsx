@@ -17,7 +17,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
               </div>
               <div>
                 <h1 className="text-xl font-bold tracking-tight text-foreground">
-                  Aman<span className="text-primary">AI</span>
+                  J<span className="text-primary">AI</span>
                 </h1>
                 <p className="text-[10px] font-medium text-muted-foreground uppercase tracking-widest leading-none">
                   Health Assistant
@@ -64,7 +64,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
       
       {/* Footer */}
       <footer className="py-6 text-center text-xs text-muted-foreground border-t border-border/40 bg-white/30">
-        <p>© {new Date().getFullYear()} AmanAI Platform. Not a substitute for professional medical advice.</p>
+        <p>© {new Date().getFullYear()} JAI Platform. Not a substitute for professional medical advice.</p>
         <p className="mt-1">In case of emergency, call your local emergency number immediately.</p>
       </footer>
     </div>
